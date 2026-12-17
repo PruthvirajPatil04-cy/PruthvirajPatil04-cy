@@ -10,19 +10,21 @@
   </a>
 </p>
 
----
+<div align="center">
+  <img src="./divider.svg" alt="Cyber Divider" width="100%" />
+</div>
 
-### `whoami`
+### Live SOC Console
 
-```text
-user      : Pruthviraj Patil (@PruthvirajPatil04-cy)
-focus     : Network Intrusion Detection & Prevention (IDS/IPS), Packet Analysis, Autonomous SOC Agents, AI/LLM Security
-stack     : Python · TypeScript · JavaScript · Next.js · React · Scapy · Redis · Prometheus · Machine Learning
-```
+<div align="center">
+  <img src="./soc-terminal.svg" alt="SOC Active Modules & Live Packet Telemetry" width="100%" />
+</div>
 
----
+<div align="center">
+  <img src="./divider.svg" alt="Cyber Divider" width="100%" />
+</div>
 
-### GitHub Telemetry
+### GitHub Telemetry & Activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=PruthvirajPatil04-cy&show_icons=true&theme=tokyonight&bg_color=0b1326&border_color=1e293b&title_color=00f0ff&icon_color=10b981&text_color=cbd5e1" alt="GitHub Stats" />
@@ -30,7 +32,7 @@ stack     : Python · TypeScript · JavaScript · Next.js · React · Scapy · R
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=PruthvirajPatil04-cy&theme=tokyonight&background=0b1326&border=1e293b&ring=00f0ff&fire=10b981&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=PruthvirajPatil04-cy&theme=tokyonight&background=0b1326&border_color=1e293b&ring=00f0ff&fire=10b981&currStreakLabel=38bdf8" alt="GitHub Streak" />
 </div>
 
 <div align="center">
@@ -41,7 +43,9 @@ stack     : Python · TypeScript · JavaScript · Next.js · React · Scapy · R
   </picture>
 </div>
 
----
+<div align="center">
+  <img src="./divider.svg" alt="Cyber Divider" width="100%" />
+</div>
 
 ### Featured Projects
 
@@ -58,7 +62,9 @@ stack     : Python · TypeScript · JavaScript · Next.js · React · Scapy · R
 - **[Password-Generator](https://github.com/PruthvirajPatil04-cy/Password-Generator)** — Cryptographically secure client-side password generator powered by `crypto.getRandomValues()` with a real-time strength meter.
 - **[Password-Strength-Checker](https://github.com/PruthvirajPatil04-cy/Password-Strength-Checker)** — Real-time password strength evaluator checking length, character diversity, and complexity requirements.
 
----
+<div align="center">
+  <img src="./divider.svg" alt="Cyber Divider" width="100%" />
+</div>
 
 ### Core Stack
 
@@ -73,10 +79,6 @@ stack     : Python · TypeScript · JavaScript · Next.js · React · Scapy · R
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
----
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/pruthviraj-patil-cyber">
-    <img src="https://img.shields.io/badge/LinkedIn-pruthviraj--patil--cyber-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+<div align="center">
+  <img src="./footer.svg" alt="End of Transmission" width="100%" />
+</div>
