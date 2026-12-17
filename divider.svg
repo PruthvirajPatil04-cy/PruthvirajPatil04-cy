@@ -1,17 +1,23 @@
-<svg width="900" height="20" viewBox="0 0 900 20" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="24" viewBox="0 0 900 24" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#00f0ff" stop-opacity="0.5"/>
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.8"/>
-      <stop offset="75%" stop-color="#38bdf8" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00f0ff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#a78bfa" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
     </linearGradient>
     <style>
-      .packet { animation: travel 3.2s linear infinite; }
-      @keyframes travel { 0% { transform: translateX(0px); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateX(840px); opacity: 0; } }
+      .p-right { animation: right 2.8s linear infinite; }
+      .p-left { animation: left 2.8s linear infinite; }
+      .core { animation: pulse 1.8s ease-in-out infinite; }
+      @keyframes right { 0% { transform: translateX(0px); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateX(830px); opacity: 0; } }
+      @keyframes left { 0% { transform: translateX(830px); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateX(0px); opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
     </style>
   </defs>
-  <line x1="20" y1="10" x2="880" y2="10" stroke="url(#lineGrad)" stroke-width="1.5"/>
-  <rect class="packet" x="20" y="8" width="44" height="4" rx="2" fill="#00f0ff"/>
+  <line x1="20" y1="12" x2="880" y2="12" stroke="url(#lineGrad)" stroke-width="1.5"/>
+  <rect class="p-right" x="20" y="10" width="44" height="4" rx="2" fill="#00f0ff"/>
+  <rect class="p-left" x="20" y="10" width="36" height="4" rx="2" fill="#a78bfa"/>
+  <polygon class="core" points="450,6 456,12 450,18 444,12" fill="#10b981"/>
 </svg>

@@ -12,13 +12,19 @@
     <style>
       .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
       .sans { font-family: 'Segoe UI', Inter, system-ui, sans-serif; }
-      .flow { stroke-dasharray: 8 6; animation: dash 1.6s linear infinite; }
+      .flow { stroke-dasharray: 8 6; animation: dash 1.2s linear infinite; }
+      .pkt1 { animation: hop1 2.2s linear infinite; }
+      .pkt2 { animation: hop2 2.2s linear 0.7s infinite; }
+      .pkt3 { animation: hop3 2.2s linear 1.4s infinite; }
       .p1 { animation: pulse 2s ease-in-out infinite; }
       .p2 { animation: pulse 2s ease-in-out 0.5s infinite; }
       .p3 { animation: pulse 2s ease-in-out 1.0s infinite; }
       .p4 { animation: pulse 2s ease-in-out 1.5s infinite; }
       @keyframes dash { to { stroke-dashoffset: -28; } }
       @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes hop1 { 0% { transform: translateX(0px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateX(34px); opacity: 0; } }
+      @keyframes hop2 { 0% { transform: translateX(0px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateX(34px); opacity: 0; } }
+      @keyframes hop3 { 0% { transform: translateX(0px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateX(34px); opacity: 0; } }
     </style>
   </defs>
 
@@ -27,13 +33,18 @@
   <text x="690" y="30" fill="#64748b" font-size="11" class="mono">ARCHITECTURE // 4-STAGE</text>
   <line x1="20" y1="42" x2="880" y2="42" stroke="#1e293b" stroke-width="1"/>
 
-  <!-- Animated Connectors -->
-  <line class="flow" x1="212" y1="126" x2="244" y2="126" stroke="url(#pipe)" stroke-width="2.2"/>
-  <line class="flow" x1="436" y1="126" x2="468" y2="126" stroke="url(#pipe)" stroke-width="2.2"/>
-  <line class="flow" x1="660" y1="126" x2="692" y2="126" stroke="url(#pipe)" stroke-width="2.2"/>
+  <!-- Animated Connectors + Traveling Packets -->
+  <line class="flow" x1="212" y1="126" x2="248" y2="126" stroke="url(#pipe)" stroke-width="2.2"/>
+  <circle class="pkt1" cx="212" cy="126" r="3.5" fill="#00f0ff"/>
 
-  <!-- Node 1: Capture -->
-  <rect x="24" y="64" width="188" height="128" rx="10" fill="#071124" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/>
+  <line class="flow" x1="436" y1="126" x2="472" y2="126" stroke="url(#pipe)" stroke-width="2.2"/>
+  <circle class="pkt2" cx="436" cy="126" r="3.5" fill="#10b981"/>
+
+  <line class="flow" x1="660" y1="126" x2="696" y2="126" stroke="url(#pipe)" stroke-width="2.2"/>
+  <circle class="pkt3" cx="660" cy="126" r="3.5" fill="#a78bfa"/>
+
+  <!-- Node 1 -->
+  <rect x="24" y="64" width="188" height="128" rx="10" fill="#071124" stroke="#00f0ff" stroke-opacity="0.6" stroke-width="1.3"/>
   <circle class="p1" cx="42" cy="84" r="4" fill="#00f0ff"/>
   <text x="54" y="88" fill="#00f0ff" font-size="10.5" font-weight="700" class="mono">01 // CAPTURE</text>
   <text x="38" y="114" fill="#f8fafc" font-size="13" font-weight="700" class="sans">Packet Analyzer</text>
@@ -41,8 +52,8 @@
   <text x="38" y="154" fill="#94a3b8" font-size="10.5" class="mono">Redis + Prometheus</text>
   <text x="38" y="172" fill="#38bdf8" font-size="10.5" class="mono">AI SOC Triage</text>
 
-  <!-- Node 2: Prevent -->
-  <rect x="248" y="64" width="188" height="128" rx="10" fill="#071124" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.2"/>
+  <!-- Node 2 -->
+  <rect x="248" y="64" width="188" height="128" rx="10" fill="#071124" stroke="#10b981" stroke-opacity="0.6" stroke-width="1.3"/>
   <circle class="p2" cx="266" cy="84" r="4" fill="#10b981"/>
   <text x="278" y="88" fill="#10b981" font-size="10.5" font-weight="700" class="mono">02 // PREVENT</text>
   <text x="262" y="114" fill="#f8fafc" font-size="13" font-weight="700" class="sans">Enterprise IPS</text>
@@ -50,8 +61,8 @@
   <text x="262" y="154" fill="#94a3b8" font-size="10.5" class="mono">Scapy + eBPF/XDP</text>
   <text x="262" y="172" fill="#34d399" font-size="10.5" class="mono">Next.js Portal</text>
 
-  <!-- Node 3: Classify -->
-  <rect x="472" y="64" width="188" height="128" rx="10" fill="#071124" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.2"/>
+  <!-- Node 3 -->
+  <rect x="472" y="64" width="188" height="128" rx="10" fill="#071124" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.3"/>
   <circle class="p3" cx="490" cy="84" r="4" fill="#38bdf8"/>
   <text x="502" y="88" fill="#38bdf8" font-size="10.5" font-weight="700" class="mono">03 // CLASSIFY</text>
   <text x="486" y="114" fill="#f8fafc" font-size="13" font-weight="700" class="sans">ML-IDS Engine</text>
@@ -59,8 +70,8 @@
   <text x="486" y="154" fill="#94a3b8" font-size="10.5" class="mono">CICIDS2017 Dataset</text>
   <text x="486" y="172" fill="#38bdf8" font-size="10.5" class="mono">DDoS &amp; Port Scans</text>
 
-  <!-- Node 4: AI Red Team -->
-  <rect x="696" y="64" width="180" height="128" rx="10" fill="#071124" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="1.2"/>
+  <!-- Node 4 -->
+  <rect x="696" y="64" width="180" height="128" rx="10" fill="#071124" stroke="#a78bfa" stroke-opacity="0.65" stroke-width="1.3"/>
   <circle class="p4" cx="714" cy="84" r="4" fill="#a78bfa"/>
   <text x="726" y="88" fill="#a78bfa" font-size="10.5" font-weight="700" class="mono">04 // RED TEAM</text>
   <text x="710" y="114" fill="#f8fafc" font-size="13" font-weight="700" class="sans">PromptBreaker AI</text>

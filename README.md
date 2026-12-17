@@ -15,6 +15,16 @@
   <img src="./divider.svg" alt="Cyber Divider" width="100%" />
 </div>
 
+### Holographic Threat Mesh & Live Defense Stream
+
+<div align="center">
+  <img src="./threat-globe.svg" alt="Holographic Threat Mesh & Live IDS/IPS Event Stream" width="100%" />
+</div>
+
+<div align="center">
+  <img src="./divider.svg" alt="Cyber Divider" width="100%" />
+</div>
+
 ### Live SOC Console
 
 <div align="center">
@@ -25,7 +35,7 @@
   <img src="./divider.svg" alt="Cyber Divider" width="100%" />
 </div>
 
-### Defense-in-Depth & AI Security Architecture
+### Defense-in-Depth & AI Security Pipeline
 
 <div align="center">
   <img src="./architecture.svg" alt="4-Stage Cybersecurity & AI Red-Teaming Pipeline" width="100%" />
