@@ -1,0 +1,55 @@
+<svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="50%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#07121f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#0ea5e9" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', Inter, system-ui, sans-serif; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      .blink { animation: blink 1.1s step-end infinite; }
+      .scan { animation: scan 5s linear infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes scan { 0% { transform: translateY(0px); } 100% { transform: translateY(220px); } }
+    </style>
+  </defs>
+
+  <rect width="900" height="220" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="220" rx="14" fill="url(#grid)"/>
+  <rect x="1.5" y="1.5" width="897" height="217" rx="13" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <rect class="scan" x="0" y="-4" width="900" height="3" fill="#00f0ff" fill-opacity="0.14"/>
+
+  <!-- Top Terminal Bar -->
+  <circle cx="28" cy="24" r="5" fill="#ef4444"/>
+  <circle cx="46" cy="24" r="5" fill="#f59e0b"/>
+  <circle cx="64" cy="24" r="5" fill="#10b981"/>
+  <text x="86" y="28" fill="#64748b" font-size="12" class="mono">root@pruthviraj-soc:~# ./load_portfolio.sh --mode=defense</text>
+
+  <!-- Live Status Pill -->
+  <rect x="705" y="14" width="170" height="22" rx="11" fill="#0f172a" stroke="#10b981" stroke-opacity="0.5"/>
+  <circle class="pulse" cx="722" cy="25" r="4" fill="#10b981"/>
+  <text x="734" y="29" fill="#34d399" font-size="11" font-weight="600" class="mono">SOC NODE: ONLINE</text>
+
+  <!-- Main Heading -->
+  <text x="40" y="96" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="1.5" class="sans">PRUTHVIRAJ PATIL</text>
+  <rect x="40" y="110" width="220" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <!-- Subtitle -->
+  <text x="40" y="142" fill="#38bdf8" font-size="16" font-weight="600" class="mono">Cybersecurity Builder  |  Network Defense  |  AI Red Teaming</text>
+  <text x="40" y="170" fill="#94a3b8" font-size="13" class="mono">&gt; Building real-time IPS/IDS engines, packet analyzers, and LLM adversarial tools<tspan class="blink" fill="#00f0ff">_</tspan></text>
+
+  <!-- Footer Telemetry -->
+  <text x="40" y="200" fill="#475569" font-size="11" class="mono">LOC: KOLHAPUR, IN   //   FOCUS: SOC · DETECTION · AI SECURITY   //   GITHUB: @PruthvirajPatil04-cy</text>
+</svg>
