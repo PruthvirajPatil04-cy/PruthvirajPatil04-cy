@@ -1,0 +1,84 @@
+<svg width="900" height="230" viewBox="0 0 900 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040914"/>
+      <stop offset="100%" stop-color="#0a162b"/>
+    </linearGradient>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="c3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', Inter, system-ui, sans-serif; }
+      .shimmer { animation: shimmer 2.6s ease-in-out infinite; }
+      @keyframes shimmer { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.55; } }
+    </style>
+  </defs>
+
+  <rect width="900" height="230" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="26" y="30" fill="#10b981" font-size="12" font-weight="700" class="mono">CAPABILITY MATRIX // SECURITY &amp; ENGINEERING ARSENAL</text>
+  <line x1="20" y1="42" x2="880" y2="42" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Column 1: Network & SOC Defense -->
+  <rect x="24" y="56" width="272" height="154" rx="10" fill="#071124" stroke="#1e293b" stroke-width="1"/>
+  <text x="40" y="78" fill="#00f0ff" font-size="11.5" font-weight="700" class="mono">NETWORK &amp; SOC DEFENSE</text>
+
+  <text x="40" y="102" fill="#cbd5e1" font-size="10.5" class="mono">Packet Analysis (L3/L4)</text>
+  <rect x="40" y="108" width="240" height="6" rx="3" fill="#0f172a"/>
+  <rect class="shimmer" x="40" y="108" width="216" height="6" rx="3" fill="url(#c1)"/>
+
+  <text x="40" y="132" fill="#cbd5e1" font-size="10.5" class="mono">IDS / IPS Systems</text>
+  <rect x="40" y="138" width="240" height="6" rx="3" fill="#0f172a"/>
+  <rect class="shimmer" x="40" y="138" width="208" height="6" rx="3" fill="url(#c1)"/>
+
+  <text x="40" y="162" fill="#cbd5e1" font-size="10.5" class="mono">Telemetry (Redis · Prometheus)</text>
+  <rect x="40" y="168" width="240" height="6" rx="3" fill="#0f172a"/>
+  <rect class="shimmer" x="40" y="168" width="192" height="6" rx="3" fill="url(#c1)"/>
+
+  <text x="40" y="194" fill="#64748b" font-size="10" class="mono">Scapy · eBPF/XDP · Traffic Triage</text>
+
+  <!-- Column 2: AI & Application Security -->
+  <rect x="314" y="56" width="272" height="154" rx="10" fill="#071124" stroke="#1e293b" stroke-width="1"/>
+  <text x="330" y="78" fill="#10b981" font-size="11.5" font-weight="700" class="mono">AI &amp; APP SECURITY</text>
+
+  <text x="330" y="102" fill="#cbd5e1" font-size="10.5" class="mono">LLM Red-Teaming &amp; Probes</text>
+  <rect x="330" y="108" width="240" height="6" rx="3" fill="#0f172a"/>
+  <rect class="shimmer" x="330" y="108" width="212" height="6" rx="3" fill="url(#c2)"/>
+
+  <text x="330" y="132" fill="#cbd5e1" font-size="10.5" class="mono">ML Threat Classification</text>
+  <rect x="330" y="138" width="240" height="6" rx="3" fill="#0f172a"/>
+  <rect class="shimmer" x="330" y="138" width="196" height="6" rx="3" fill="url(#c2)"/>
+
+  <text x="330" y="162" fill="#cbd5e1" font-size="10.5" class="mono">SARIF 2.1.0 &amp; Web Crypto</text>
+  <rect x="330" y="168" width="240" height="6" rx="3" fill="#0f172a"/>
+  <rect class="shimmer" x="330" y="168" width="204" height="6" rx="3" fill="url(#c2)"/>
+
+  <text x="330" y="194" fill="#64748b" font-size="10" class="mono">SHA-256 · HMAC · CSPRNG · CICIDS</text>
+
+  <!-- Column 3: Full-Stack Engineering -->
+  <rect x="604" y="56" width="272" height="154" rx="10" fill="#071124" stroke="#1e293b" stroke-width="1"/>
+  <text x="620" y="78" fill="#a78bfa" font-size="11.5" font-weight="700" class="mono">SYSTEMS &amp; FULL-STACK</text>
+
+  <text x="620" y="102" fill="#cbd5e1" font-size="10.5" class="mono">Python (Async &amp; Security)</text>
+  <rect x="620" y="108" width="240" height="6" rx="3" fill="#0f172a"/>
+  <rect class="shimmer" x="620" y="108" width="224" height="6" rx="3" fill="url(#c3)"/>
+
+  <text x="620" y="132" fill="#cbd5e1" font-size="10.5" class="mono">TypeScript · Next.js · React</text>
+  <rect x="620" y="138" width="240" height="6" rx="3" fill="#0f172a"/>
+  <rect class="shimmer" x="620" y="138" width="202" height="6" rx="3" fill="url(#c3)"/>
+
+  <text x="620" y="162" fill="#cbd5e1" font-size="10.5" class="mono">JavaScript · HTML5 · CSS3</text>
+  <rect x="620" y="168" width="240" height="6" rx="3" fill="#0f172a"/>
+  <rect class="shimmer" x="620" y="168" width="210" height="6" rx="3" fill="url(#c3)"/>
+
+  <text x="620" y="194" fill="#64748b" font-size="10" class="mono">Linux · Git · GitHub Actions</text>
+</svg>
