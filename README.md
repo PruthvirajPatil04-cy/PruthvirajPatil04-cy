@@ -154,7 +154,7 @@
   <img src="./divider.svg" alt="Cyber Divider" width="100%" />
 </div>
 
-### GitHub Telemetry, Activity Graph & Trophies
+### GitHub Telemetry & Contribution Activity
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=PruthvirajPatil04-cy&show_icons=true&theme=tokyonight&bg_color=0b1326&border_color=1e293b&title_color=00f0ff&icon_color=10b981&text_color=cbd5e1" alt="GitHub Stats" />
@@ -166,11 +166,7 @@
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PruthvirajPatil04-cy&bg_color=060b16&color=00f0ff&line=10b981&point=38bdf8&area=true&hide_border=false&border_color=1e293b" alt="GitHub Activity Graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=PruthvirajPatil04-cy&theme=tokyonight&no-frame=false&no-bg=false&margin-w=6&column=7" alt="GitHub Trophies" />
+  <img src="./telemetry-graph.svg" alt="Signal Activity & Portfolio Telemetry" width="100%" />
 </div>
 
 <div align="center">

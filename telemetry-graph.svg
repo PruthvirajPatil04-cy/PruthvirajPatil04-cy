@@ -1,0 +1,60 @@
+<svg width="900" height="180" viewBox="0 0 900 180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="100%" stop-color="#091529"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .trace { stroke-dasharray: 18 8; animation: dash 2.2s linear infinite; }
+      .dot1 { animation: pulse 1.8s ease-in-out infinite; }
+      .dot2 { animation: pulse 1.8s ease-in-out 0.45s infinite; }
+      .dot3 { animation: pulse 1.8s ease-in-out 0.9s infinite; }
+      .dot4 { animation: pulse 1.8s ease-in-out 1.35s infinite; }
+      @keyframes dash { to { stroke-dashoffset: -52; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    </style>
+  </defs>
+
+  <rect width="900" height="180" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="26" y="28" fill="#00f0ff" font-size="11.5" font-weight="700" class="mono">SIGNAL ACTIVITY &amp; PORTFOLIO TELEMETRY</text>
+  <text x="720" y="28" fill="#10b981" font-size="10.5" class="mono">SELF-HOSTED // 100% UP</text>
+  <line x1="20" y1="38" x2="880" y2="38" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Subtle Horizontal Grid -->
+  <line x1="30" y1="68" x2="870" y2="68" stroke="#1e293b" stroke-opacity="0.55" stroke-dasharray="3 5"/>
+  <line x1="30" y1="98" x2="870" y2="98" stroke="#1e293b" stroke-opacity="0.55" stroke-dasharray="3 5"/>
+  <line x1="30" y1="128" x2="870" y2="128" stroke="#1e293b" stroke-opacity="0.55" stroke-dasharray="3 5"/>
+
+  <!-- Area & Animated Signal Line -->
+  <path d="M 30 132 L 110 116 L 190 122 L 270 86 L 350 96 L 430 64 L 510 82 L 590 56 L 670 76 L 750 52 L 830 66 L 870 58 L 870 140 L 30 140 Z" fill="url(#areaGrad)"/>
+  <path class="trace" d="M 30 132 L 110 116 L 190 122 L 270 86 L 350 96 L 430 64 L 510 82 L 590 56 L 670 76 L 750 52 L 830 66 L 870 58" fill="none" stroke="url(#lineGrad)" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- Peak Nodes -->
+  <circle class="dot1" cx="270" cy="86" r="4" fill="#00f0ff"/>
+  <circle class="dot2" cx="430" cy="64" r="4" fill="#10b981"/>
+  <circle class="dot3" cx="590" cy="56" r="4" fill="#38bdf8"/>
+  <circle class="dot4" cx="750" cy="52" r="4" fill="#a78bfa"/>
+
+  <!-- Bottom Milestone Pills -->
+  <rect x="26" y="148" width="194" height="22" rx="6" fill="#071224" stroke="#00f0ff" stroke-opacity="0.4"/>
+  <text x="42" y="163" fill="#e2e8f0" font-size="10.5" class="mono">REPOS: 7 PUBLIC</text>
+
+  <rect x="236" y="148" width="204" height="22" rx="6" fill="#071224" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="252" y="163" fill="#e2e8f0" font-size="10.5" class="mono">DOMAINS: SOC + AI SEC</text>
+
+  <rect x="456" y="148" width="200" height="22" rx="6" fill="#071224" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="472" y="163" fill="#e2e8f0" font-size="10.5" class="mono">CORE: PYTHON · TS · JS</text>
+
+  <rect x="672" y="148" width="202" height="22" rx="6" fill="#071224" stroke="#a78bfa" stroke-opacity="0.4"/>
+  <text x="688" y="163" fill="#e2e8f0" font-size="10.5" class="mono">SNAKE: AUTO-SYNC 24H</text>
+</svg>
